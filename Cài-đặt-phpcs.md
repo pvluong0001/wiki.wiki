@@ -21,6 +21,6 @@
 - Để kiểm tra code convention -> thực thi câu lệnh
 **./vendor/bin/phpcs**
 
-## - Tài liệu về code convention psr2:
+## Tài liệu về code convention psr2:
 * https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-1-basic-coding-standard.md
 * https://www.php-fig.org/psr/psr-2/
