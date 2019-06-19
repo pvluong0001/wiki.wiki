@@ -3,8 +3,8 @@
 **composer require --dev squizlabs/php_codesniffer**
 - Thêm file cấu hình **phpcs.xml**
 
-<?xml version="1.0"?>
-<ruleset name="PSR2">    
+`<?xml version="1.0"?>`
+`<ruleset name="PSR2">`
 <description>The PSR2 coding standard.</description>    
 <rule ref="PSR2"/>     
 <file>app/</file>     
